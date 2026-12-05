@@ -1,0 +1,21 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+pydantic-settings==2.7.1
+sqlmodel==0.0.22
+psycopg[binary]==3.2.3
+httpx==0.28.1
+PyJWT[crypto]==2.10.1
+opencv-python-headless==4.10.0.84
+numpy==2.2.1
+Pillow==11.1.0
+pypdfium2==4.30.0
+rapidfuzz==3.11.0
+pandas==2.2.3
+openpyxl==3.1.5
+google-cloud-documentai==3.1.0
+openai==1.59.7
+pytest==8.3.4
+# Optional, for browser-automation transfer (1.48 still supports macOS 12; newer needs macOS 13+):
+#   pip install playwright==1.48.0 && playwright install chromium
